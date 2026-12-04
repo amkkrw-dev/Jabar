@@ -26,7 +26,7 @@ header{background:#0f3d2e;color:#fff;padding:22px 16px}header h1{margin:0;font-s
 <script>
 let all=[], shown=0; const PAGE=40;
 async function init(){
-  const r=await fetch('data.json'); all=await r.json();
+  const r=await fetch('data.txt'); all=await r.json();
   const kabs=[...new Set(all.map(x=>x.kabupaten).filter(Boolean))].sort();
   const prods=[...new Set(all.map(x=>x.produk).filter(Boolean))].sort();
   kab.innerHTML='<option value="">Semua Kabupaten/Kota</option>'+kabs.map(k=>`<option>${k}</option>`).join('');
