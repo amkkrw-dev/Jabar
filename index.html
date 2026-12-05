@@ -17,7 +17,14 @@ header{background:#0f3d2e;color:#fff;padding:22px 16px}header h1{margin:0;font-s
 .card p{margin:4px 0;font-size:14px;color:#444}
 .more{text-align:center;margin:20px}.more button{padding:12px 22px;border:0;background:#0f3d2e;color:#fff;border-radius:10px;font-size:15px}
 </style></head><body>
-<header><div class="wrap" style="padding:0"><h1>Direktori Industri Manufaktur Jawa Barat 2023</h1><p>Sumber: BPS Jawa Barat • 8.422 perusahaan • Cari nama, produk, atau kabupaten</p></div></header>
+<header><div class="wrap" style="padding:0"><h1>Direktori Industri Manufaktur Jawa Barat 2023</h1><p>Sumber: BPS Jawa Barat • 8.307 perusahaan • Cari nama, produk, atau kabupaten</p></div>
+<div class="wrap" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+  <select id="kabFilter" style="padding:10px;border-radius:10px;border:1px solid #ddd;flex:1">
+    <option value="">Semua Kabupaten/Kota</option>
+  </select>
+  <button id="btnCari" style="padding:10px 20px;border-radius:10px;background:#2563eb;color:#fff;border:none;font-weight:bold;cursor:pointer">🔍 Cari</button>
+</div>
+</header>
 <div class="wrap"><div class="search">
 <input id="q" placeholder="Cari: misal Roti, Teh, PT Agar...">
 <select id="kab"><option value="">Semua Kabupaten/Kota</option></select>
@@ -26,7 +33,7 @@ header{background:#0f3d2e;color:#fff;padding:22px 16px}header h1{margin:0;font-s
 <script>
 let all=[], shown=0; const PAGE=40;
 async function init(){
-  const r=await fetch('data.json'); all=await r.json();
+  const r=await fetch("umk.json").then(r=>r.json()).then(d=>window.UMK=d).catch(()=>{}); fetch('data.json'); all=await r.json();
   const kabs=[...new Set(all.map(x=>(x.kabupaten || x.kab || '')).filter(Boolean))].sort();
   const prods=[...new Set(all.map(x=>x.produk).filter(Boolean))].sort();
   kab.innerHTML='<option value="">Semua Kabupaten/Kota</option>'+kabs.map(k=>`<option>${k}</option>`).join('');
