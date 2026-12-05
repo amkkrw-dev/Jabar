@@ -26,8 +26,8 @@ header{background:#0f3d2e;color:#fff;padding:22px 16px}header h1{margin:0;font-s
 <script>
 let all=[], shown=0; const PAGE=40;
 async function init(){
-  const r=await fetch('data.txt'); all=await r.json();
-  const kabs=[...new Set(all.map(x=>x.kabupaten).filter(Boolean))].sort();
+  const r=await fetch('data.json'); all=await r.json();
+  const kabs=[...new Set(all.map(x=>(x.kabupaten || x.kab || '')).filter(Boolean))].sort();
   const prods=[...new Set(all.map(x=>x.produk).filter(Boolean))].sort();
   kab.innerHTML='<option value="">Semua Kabupaten/Kota</option>'+kabs.map(k=>`<option>${k}</option>`).join('');
   produk.innerHTML='<option value="">Semua Produk</option>'+prods.map(p=>`<option>${p}</option>`).join('');
@@ -35,14 +35,14 @@ async function init(){
 }
 function filtered(){
   const q=qEl.value.toLowerCase(), k=kab.value, p=produk.value;
-  return all.filter(x=> (!q||x.search.includes(q)) && (!k||x.kabupaten===k) && (!p||x.produk===p));
+  return all.filter(x=> (!q||x.search.includes(q)) && (!k||(x.kabupaten || x.kab || '')===k) && (!p||x.produk===p));
 }
 function render(reset){
   if(reset) shown=0;
   const f=filtered(); meta.textContent=`Menampilkan ${Math.min(shown+PAGE,f.length)} dari ${f.length} perusahaan`;
   const slice=f.slice(shown, shown+PAGE);
   if(reset) list.innerHTML='';
-  list.innerHTML+=slice.map(x=>`<div class="card"><span class="badge">${x.produk||'-'}</span><h3>${x.nama_raw}</h3><p>📍 ${x.alamat}</p><p><b>${x.kabupaten||''}</b></p></div>`).join('');
+  list.innerHTML+=slice.map(x=>`<div class="card"><span class="badge">${x.produk||'-'}</span><h3>${(x.nama_raw || x.nama || '-')}</h3><p>📍 ${x.alamat}</p><p><b>${(x.kabupaten || x.kab || '')||''}</b></p></div>`).join('');
   shown+=PAGE; loadMore.style.display= shown>=f.length?'none':'inline-block';
 }
 const qEl=document.getElementById('q'), kab=document.getElementById('kab'), produk=document.getElementById('produk'), list=document.getElementById('list'), meta=document.getElementById('meta'), loadMore=document.getElementById('loadMore');
