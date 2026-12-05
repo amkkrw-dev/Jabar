@@ -3,50 +3,57 @@
 <style>
 body{margin:0;font-family:system-ui;background:#f6f7f9}
 header{background:#0b3d2e;color:#fff;padding:24px 16px}
-header h1{margin:0;font-size:26px}header p{opacity:.9}
+header h1{margin:0;font-size:26px}
 .wrap{max-width:900px;margin:0 auto;padding:14px}
 input,select{padding:12px;border-radius:10px;border:1px solid #ddd;font-size:15px}
 input{width:100%;box-sizing:border-box}
 button{padding:12px 18px;border-radius:10px;background:#2563eb;color:#fff;border:0;font-weight:700;cursor:pointer}
-.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:10px;display:flex;gap:12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.logo{width:54px;height:54px;min-width:54px;border-radius:50%;background:#1e40af;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:10px;display:flex;gap:12px}
+.logo{width:54px;height:54px;min-width:54px;border-radius:50%;background:#1e40af;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
 .nama{color:#1e40af;font-weight:800;font-size:17px}
 .alamat{color:#334155;margin-top:4px}
 .produk{color:#ea580c;font-weight:700;margin-top:4px}
 .kab{color:#64748b;font-size:13px;margin-top:4px}
 .umk{color:#059669;font-weight:800}
 .kbli{color:#7c3aed;font-weight:700}
+.umsk{color:#7c3aed;font-weight:800}
 </style></head>
-<body><header><h1>Data Perusahaan di Jawa Barat Tahun 2027</h1><p>Sumber: BPS Jawa Barat • 8.307 perusahaan • Cari nama, produk, atau kabupaten</p>
-<div style="display:flex;gap:8px"><select id="kabFilter" style="flex:1"><option value="">Semua Kabupaten/Kota</option></select><button id="btnCari">🔍 Cari</button></div></header>
-<div class="wrap"><input id="q" placeholder="Cari: misal Roti, Teh, PT Agar..."><p id="count"></p><div id="list"></div></div>
+<body>
+<header><h1>Data Perusahaan di Jawa Barat Tahun 2027</h1><p>Sumber: BPS Jawa Barat | 8.307 perusahaan | <a href="umsk.html" style="color:#fde68a">Cek UMSK 2027 per KBLI</a></p>
+<div style="display:flex;gap:8px"><select id="kabFilter" style="flex:1"><option value="">Semua Kabupaten/Kota</option></select><button id="btnCari">Cari</button></div>
+</header>
+<div class="wrap"><input id="q" placeholder="Cari: misal Roti, Teh, PT Agar..."><p id="count"></p><div id="list"></div><button id="btnMore" style="width:100%;display:none">Lihat Semua</button></div>
 <script>
-let DATA=[], UMK={};
+let DATA=[],UMK={},UMSK={},LIMIT=40;
 async function load(){
-  DATA = await (await fetch('data.json')).json();
-  try{ UMK = await (await fetch('umk.json')).json(); }catch(e){}
-  let kabs=[...new Set(DATA.map(x=>x.kabupaten||x.kab))].sort();
-  document.getElementById('kabFilter').innerHTML='<option value="">Semua Kabupaten/Kota</option>'+kabs.map(k=>'<option>'+k+'</option>').join('');
-  render();
+DATA=await(await fetch('data.json')).json();
+try{UMK=await(await fetch('umk.json')).json()}catch(e){}
+try{UMSK=await(await fetch('umsk2027.json')).json()}catch(e){}
+let kabs=[...new Set(DATA.map(x=>x.kabupaten||x.kab))].sort();
+document.getElementById('kabFilter').innerHTML='<option value="">Semua Kabupaten/Kota</option>'+kabs.map(k=>'<option>'+k+'</option>').join('');
+render();
 }
-function initials(n){ return (n||'').replace(/[^A-Z]/g,'').slice(0,2) || 'PT'; }
+function initials(n){return (n||'').replace(/[^A-Z]/g,'').slice(0,2)||'PT'}
 function render(){
-  let q=document.getElementById('q').value.toLowerCase();
-  let kab=document.getElementById('kabFilter').value;
-  let f=DATA.filter(x=>{
-    let hay=((x.nama||'')+' '+(x.produk||'')+' '+(x.kabupaten||x.kab||'')).toLowerCase();
-    return (!q||hay.includes(q)) && (!kab||(x.kabupaten||x.kab)==kab);
-  });
-  document.getElementById('count').textContent='Menampilkan '+Math.min(f.length,40)+' dari '+f.length+' perusahaan';
-  document.getElementById('list').innerHTML=f.slice(0,40).map(x=>{
-    let k=x.kabupaten||x.kab||'-';
-    let umk=UMK[k]? 'Rp '+UMK[k].toLocaleString('id-ID') : '-';
-    let kbli=x.kbli||x.KBLI||'-';
-    return '<div class="card"><div class="logo">'+initials(x.nama)+'</div><div><div class="nama">'+(x.nama||'-')+'</div><div class="alamat">📍 '+(x.alamat||'-')+'</div><div class="produk">🏭 Produk: '+(x.produk||'-')+'</div><div class="kab">Kabupaten: '+k+' | <span class="kbli">KBLI: '+kbli+'</span></div><div class="umk">💰 UMK 2027: '+umk+'</div></div></div>';
-  }).join('') || '<p>Tidak ketemu</p>';
+let q=document.getElementById('q').value.toLowerCase();
+let kab=document.getElementById('kabFilter').value;
+let f=DATA.filter(x=>{let hay=((x.nama||'')+' '+(x.produk||'')+' '+(x.kabupaten||x.kab||'')).toLowerCase();return (!q||hay.includes(q)) && (!kab||(x.kabupaten||x.kab)==kab);});
+document.getElementById('count').textContent='Menampilkan '+Math.min(f.length,LIMIT)+' dari '+f.length+' perusahaan';
+let btn=document.getElementById('btnMore');
+btn.style.display=(f.length>LIMIT)?'block':'none';
+btn.textContent='Lihat Semua ('+f.length+' perusahaan)';
+document.getElementById('list').innerHTML=f.slice(0,LIMIT).map(x=>{
+let k=x.kabupaten||x.kab||'-';
+let umk=UMK[k]?'Rp '+UMK[k].toLocaleString('id-ID'):'-';
+let kbli=x.kbli||x.KBLI||'-';
+let uv=(UMSK[k]&&UMSK[k][String(kbli)])?UMSK[k][String(kbli)][1]:null;
+let ut=uv?'<div class="umsk">UMSK 2027: Rp '+uv.toLocaleString('id-ID')+' ('+UMSK[k][String(kbli)][0]+')</div>':'';
+return '<div class="card"><div class="logo">'+initials(x.nama)+'</div><div><div class="nama">'+(x.nama||'-')+'</div><div class="alamat">'+(x.alamat||'-')+'</div><div class="produk">Produk: '+(x.produk||'-')+'</div><div class="kab">Kabupaten: '+k+' | <span class="kbli">KBLI: '+kbli+'</span></div><div class="umk">UMK 2027: '+umk+'</div>'+ut+'</div></div>';
+}).join('')||'<p>Tidak ketemu</p>';
 }
-document.getElementById('btnCari').onclick=render;
-document.getElementById('q').addEventListener('input',render);
-document.getElementById('kabFilter').addEventListener('change',render);
+document.getElementById('btnCari').onclick=()=>{LIMIT=40;render()};
+document.getElementById('btnMore').onclick=()=>{LIMIT=10000;render()};
+document.getElementById('q').addEventListener('input',()=>{LIMIT=40;render()});
+document.getElementById('kabFilter').addEventListener('change',()=>{LIMIT=40;render()});
 load();
 </script></body></html>

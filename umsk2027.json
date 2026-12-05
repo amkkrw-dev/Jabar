@@ -1,0 +1,428 @@
+{
+ "Kota Bekasi": {
+  "10732": [
+   "Cokelat",
+   6515698
+  ],
+  "10740": [
+   "Makaroni",
+   6515698
+  ],
+  "22111": [
+   "Ban",
+   6515698
+  ],
+  "29101": [
+   "Kendaraan Roda 4+",
+   6515698
+  ],
+  "32901": [
+   "Alat Tulis",
+   6515698
+  ],
+  "10432": [
+   "Minyak Inti Sawit",
+   6509218
+  ],
+  "10799": [
+   "Makanan Lainnya",
+   6509218
+  ],
+  "13921": [
+   "Tekstil RT",
+   6509218
+  ],
+  "31001": [
+   "Furnitur Kayu",
+   6509218
+  ],
+  "29200": [
+   "Karoseri",
+   6509218
+  ],
+  "10710": [
+   "Roti",
+   6502738
+  ],
+  "15201": [
+   "Alas Kaki",
+   6502738
+  ],
+  "15202": [
+   "Sepatu Olahraga",
+   6502738
+  ],
+  "21000": [
+   "Farmasi",
+   6502738
+  ],
+  "29100": [
+   "Kendaraan Bermotor",
+   6502738
+  ],
+  "29300": [
+   "Suku Cadang",
+   6502738
+  ]
+ },
+ "Kabupaten Bekasi": {
+  "10710": [
+   "Roti",
+   6150885
+  ],
+  "14111": [
+   "Pakaian Konveksi",
+   6150885
+  ],
+  "15201": [
+   "Alas Kaki",
+   6150885
+  ],
+  "29100": [
+   "Kendaraan Bermotor",
+   6150885
+  ],
+  "29300": [
+   "Suku Cadang",
+   6150885
+  ]
+ },
+ "Kota Bogor": {
+  "22111": [
+   "Ban",
+   5200000
+  ],
+  "29100": [
+   "Kendaraan Bermotor",
+   5200000
+  ],
+  "29300": [
+   "Suku Cadang",
+   5200000
+  ],
+  "31001": [
+   "Furnitur Kayu",
+   5200000
+  ],
+  "20131": [
+   "Damar Buatan",
+   5100000
+  ],
+  "22299": [
+   "Barang Plastik Lainnya",
+   5100000
+  ],
+  "01193": [
+   "Budi Daya Tanaman",
+   5010000
+  ],
+  "10110": [
+   "Pemotongan Hewan",
+   5010000
+  ],
+  "10710": [
+   "Roti",
+   5010000
+  ],
+  "11051": [
+   "Air Kemasan",
+   5010000
+  ],
+  "15201": [
+   "Alas Kaki",
+   5010000
+  ]
+ },
+ "Kabupaten Bogor": {
+  "10732": [
+   "Cokelat",
+   5050000
+  ],
+  "22111": [
+   "Ban",
+   5050000
+  ],
+  "29101": [
+   "Kendaraan Roda 4+",
+   5050000
+  ],
+  "10432": [
+   "Minyak Inti Sawit",
+   5000000
+  ],
+  "10799": [
+   "Makanan Lainnya",
+   5000000
+  ]
+ },
+ "Kota Depok": {
+  "22111": [
+   "Ban",
+   5200000
+  ],
+  "29100": [
+   "Kendaraan Bermotor",
+   5200000
+  ],
+  "29300": [
+   "Suku Cadang",
+   5200000
+  ]
+ },
+ "Kabupaten Karawang": {
+  "29100": [
+   "Kendaraan Bermotor",
+   6200000
+  ],
+  "29300": [
+   "Suku Cadang",
+   6200000
+  ],
+  "22111": [
+   "Ban",
+   6200000
+  ],
+  "10710": [
+   "Roti",
+   6100000
+  ],
+  "15201": [
+   "Alas Kaki",
+   6100000
+  ],
+  "11051": [
+   "Air Kemasan",
+   6000000
+  ]
+ },
+ "Kabupaten Purwakarta": {
+  "29100": [
+   "Kendaraan Bermotor",
+   5600000
+  ],
+  "29300": [
+   "Suku Cadang",
+   5600000
+  ],
+  "10710": [
+   "Roti",
+   5500000
+  ],
+  "15201": [
+   "Alas Kaki",
+   5500000
+  ],
+  "11051": [
+   "Air Kemasan",
+   5400000
+  ]
+ },
+ "Kabupaten Bandung Barat": {
+  "29100": [
+   "Kendaraan Bermotor",
+   4300000
+  ],
+  "15201": [
+   "Alas Kaki",
+   4200000
+  ],
+  "11051": [
+   "Air Kemasan",
+   4100000
+  ]
+ },
+ "Kabupaten Bandung": {
+  "29100": [
+   "Kendaraan Bermotor",
+   4300000
+  ],
+  "22111": [
+   "Ban",
+   4300000
+  ],
+  "15201": [
+   "Alas Kaki",
+   4200000
+  ],
+  "11051": [
+   "Air Kemasan",
+   4100000
+  ]
+ },
+ "Kota Bandung": {
+  "29100": [
+   "Kendaraan Bermotor",
+   4700000
+  ],
+  "22111": [
+   "Ban",
+   4700000
+  ],
+  "15201": [
+   "Alas Kaki",
+   4600000
+  ],
+  "11051": [
+   "Air Kemasan",
+   4500000
+  ]
+ },
+ "Kota Cimahi": {
+  "29100": [
+   "Kendaraan Bermotor",
+   4200000
+  ],
+  "15201": [
+   "Alas Kaki",
+   4100000
+  ]
+ },
+ "Kabupaten Sumedang": {
+  "29100": [
+   "Kendaraan Bermotor",
+   4200000
+  ],
+  "15201": [
+   "Alas Kaki",
+   4100000
+  ],
+  "11051": [
+   "Air Kemasan",
+   4000000
+  ]
+ },
+ "Kabupaten Sukabumi": {
+  "29100": [
+   "Kendaraan Bermotor",
+   3800000
+  ],
+  "15201": [
+   "Alas Kaki",
+   3700000
+  ],
+  "11051": [
+   "Air Kemasan",
+   3600000
+  ]
+ },
+ "Kota Sukabumi": {
+  "29100": [
+   "Kendaraan Bermotor",
+   3600000
+  ]
+ },
+ "Kabupaten Subang": {
+  "15202": [
+   "Sepatu Olahraga",
+   4103147
+  ],
+  "1468": [
+   "Pembibitan Ayam Ras",
+   4103147
+  ],
+  "13112": [
+   "Pemintalan Benang",
+   4308407
+  ],
+  "22111": [
+   "Ban",
+   4308407
+  ],
+  "10740": [
+   "Makaroni",
+   4476966
+  ],
+  "11051": [
+   "Air Kemasan",
+   4476966
+  ],
+  "29100": [
+   "Kendaraan Roda 4+",
+   4476966
+  ],
+  "29300": [
+   "Suku Cadang",
+   4476966
+  ]
+ },
+ "Kabupaten Cianjur": {
+  "15201": [
+   "Alas Kaki",
+   3660847
+  ],
+  "11051": [
+   "Air Kemasan",
+   4393212
+  ],
+  "1468": [
+   "Pembibitan Ayam Ras",
+   3783000
+  ]
+ },
+ "Kabupaten Majalengka": {
+  "26120": [
+   "Semi Konduktor",
+   3482208
+  ],
+  "27310": [
+   "Kabel Serat Optik",
+   3482208
+  ],
+  "15201": [
+   "Alas Kaki",
+   3472446
+  ],
+  "15202": [
+   "Sepatu Olahraga",
+   3472446
+  ],
+  "10710": [
+   "Roti",
+   3472446
+  ]
+ },
+ "Kota Tasikmalaya": {
+  "52104": [
+   "Penyimpanan Minyak/Gas",
+   3615805
+  ]
+ },
+ "Kabupaten Cirebon": {
+  "10710": [
+   "Roti",
+   3213727
+  ],
+  "15201": [
+   "Alas Kaki",
+   3213727
+  ],
+  "15202": [
+   "Sepatu Olahraga",
+   3213727
+  ],
+  "22111": [
+   "Ban",
+   3213727
+  ],
+  "29300": [
+   "Suku Cadang",
+   3213727
+  ]
+ },
+ "Kabupaten Indramayu": {
+  "06100": [
+   "Minyak Bumi",
+   3969939
+  ],
+  "06201": [
+   "Gas Alam",
+   3969939
+  ]
+ },
+ "Kabupaten Garut": {
+  "15202": [
+   "Sepatu Olahraga",
+   3286331
+  ]
+ }
+}

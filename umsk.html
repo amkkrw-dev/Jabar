@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cek UMSK 2027 Jawa Barat</title>
+<style>
+body{margin:0;font-family:system-ui;background:#f6f7f9}
+header{background:#0b3d2e;color:#fff;padding:24px 16px}
+header h1{margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:14px}
+input,select{padding:12px;border-radius:10px;border:1px solid #ddd;width:100%;box-sizing:border-box;font-size:15px;margin-bottom:8px}
+button{padding:12px 18px;border-radius:10px;background:#7c3aed;color:#fff;border:0;font-weight:700;cursor:pointer}
+.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:10px}
+.umsk{color:#7c3aed;font-weight:800;font-size:18px}
+</style></head>
+<body>
+<header><h1>Cek UMSK 2027 Jawa Barat</h1><p>SK Gubernur 561.7/Kep.749-Kesra/2026 | Berlaku 1 Jan 2027 | <a href="index.html" style="color:#fff">Kembali ke Data Perusahaan</a></p></header>
+<div class="wrap">
+<select id="kab"><option value="">Pilih Kabupaten/Kota</option></select>
+<input id="q" placeholder="Ketik KBLI atau sektor: misal 15202, Sepatu, Ban...">
+<button onclick="render()">Cek UMSK</button>
+<p id="count"></p><div id="list"></div>
+</div>
+<script>
+let U={},UMK={};
+async function load(){
+U=await(await fetch('umsk2027.json')).json();
+try{UMK=await(await fetch('umk.json')).json()}catch(e){}
+document.getElementById('kab').innerHTML='<option value="">Pilih Kabupaten/Kota</option>'+Object.keys(U).sort().map(k=>'<option>'+k+'</option>').join('');
+}
+function render(){
+let kab=document.getElementById('kab').value;
+let q=document.getElementById('q').value.toLowerCase();
+if(!kab){document.getElementById('list').innerHTML='<p>Pilih kabupaten dulu</p>';return}
+let rows=Object.entries(U[kab]||{}).filter(([k,v])=>(k+v[0]).toLowerCase().includes(q));
+document.getElementById('count').textContent='Kabupaten: '+kab+' | UMK 2027: Rp '+(UMK[kab]?UMK[kab].toLocaleString('id-ID'):'-')+' | '+rows.length+' sektor UMSK';
+document.getElementById('list').innerHTML=rows.map(([k,v])=>'<div class="card"><b>KBLI '+k+'</b> - '+v[0]+'<div class="umsk">UMSK 2027: Rp '+v[1].toLocaleString('id-ID')+'</div><div style="color:#64748b;font-size:13px">Selisih vs UMK: Rp '+(UMK[kab]?(v[1]-UMK[kab]).toLocaleString('id-ID'):'-')+'</div></div>').join('')||'<p>Tidak ketemu</p>';
+}
+document.getElementById('kab').addEventListener('change',render);
+document.getElementById('q').addEventListener('input',render);
+load();
+</script></body></html>
