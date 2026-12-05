@@ -26,7 +26,7 @@ button{padding:12px 18px;border-radius:10px;background:#2563eb;color:#fff;border
 <script>
 let DATA=[],UMK={},UMSK={},LIMIT=40;
 async function load(){
-DATA=DATA.map(x=>{if((x.nama||'').includes('Hino')){x.kabupaten='Kabupaten Purwakarta';x.kbli='29100'}return x});
+DATA=await(await fetch('data.json')).json();
 try{UMK=await(await fetch('umk.json')).json()}catch(e){}
 try{UMSK=await(await fetch('umsk2027.json')).json()}catch(e){}
 let kabs=[...new Set(DATA.map(x=>x.kabupaten||x.kab))].sort();
