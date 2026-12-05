@@ -1,427 +1,1853 @@
 {
+ "Kabupaten Karawang": {
+  "29100": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "30911": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "29300": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "30912": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "24102": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "24103": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "24202": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "24203": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "24310": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "24320": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "35111": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "35140": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "27203": [
+   "UMSK Kabupaten Karawang",
+   6371284
+  ],
+  "19202": [
+   "UMSK Kabupaten Karawang",
+   6344284
+  ],
+  "22111": [
+   "UMSK Kabupaten Karawang",
+   6344284
+  ],
+  "22206": [
+   "UMSK Kabupaten Karawang",
+   6344284
+  ],
+  "23111": [
+   "UMSK Kabupaten Karawang",
+   6344284
+  ],
+  "27202": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "27403": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "22192": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "25112": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "25120": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "25910": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "25920": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "25951": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "25999": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "27111": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28113": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28130": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28140": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28160": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28193": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28220": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28230": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28240": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28291": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "28299": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "20112": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "20116": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "20131": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "20132": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "20221": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "35201": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "35202": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "20212": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "24100": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "33122": [
+   "UMSK Kabupaten Karawang",
+   6323284
+  ],
+  "33121": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "33131": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "33141": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "33142": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "33190": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "33200": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13111": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13112": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13113": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13121": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13131": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13132": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13921": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13910": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13993": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13991": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "13942": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20293": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20299": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20294": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20111": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20119": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20121": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20292": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20291": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20231": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "10791": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "12009": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "12002": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "12003": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "23129": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "28292": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "22293": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20114": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20211": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "52104": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "45301": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "45405": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "45101": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "46632": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "26110": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "10799": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "23959": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "17022": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "10732": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "10503": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "10801": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "23922": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "23919": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "23955": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "23962": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "22202": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "22205": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "93111": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "20301": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ],
+  "15202": [
+   "UMSK Kabupaten Karawang",
+   6311284
+  ]
+ },
  "Kota Bekasi": {
   "10732": [
-   "Cokelat",
+   "UMSK Kota Bekasi",
    6515698
   ],
   "10740": [
-   "Makaroni",
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "10750": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "10801": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "18111": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "20231": [
+   "UMSK Kota Bekasi",
    6515698
   ],
   "22111": [
-   "Ban",
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "22230": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "22291": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "24102": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "24204": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "25112": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "25119": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "26220": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "26410": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "27320": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "27510": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "28160": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "28193": [
+   "UMSK Kota Bekasi",
+   6515698
+  ],
+  "28240": [
+   "UMSK Kota Bekasi",
    6515698
   ],
   "29101": [
-   "Kendaraan Roda 4+",
+   "UMSK Kota Bekasi",
    6515698
   ],
   "32901": [
-   "Alat Tulis",
+   "UMSK Kota Bekasi",
    6515698
   ],
   "10432": [
-   "Minyak Inti Sawit",
+   "UMSK Kota Bekasi",
    6509218
   ],
   "10799": [
-   "Makanan Lainnya",
+   "UMSK Kota Bekasi",
    6509218
   ],
   "13921": [
-   "Tekstil RT",
+   "UMSK Kota Bekasi",
    6509218
   ],
-  "31001": [
-   "Furnitur Kayu",
+  "17011": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "17022": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "17091": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "20221": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "22191": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "22292": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "22293": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "22299": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "23112": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "23990": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "25113": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "25910": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "25999": [
+   "UMSK Kota Bekasi",
    6509218
   ],
   "29200": [
-   "Karoseri",
+   "UMSK Kota Bekasi",
    6509218
   ],
-  "10710": [
-   "Roti",
-   6502738
-  ],
-  "15201": [
-   "Alas Kaki",
-   6502738
-  ],
-  "15202": [
-   "Sepatu Olahraga",
-   6502738
-  ],
-  "21000": [
-   "Farmasi",
-   6502738
-  ],
-  "29100": [
-   "Kendaraan Bermotor",
-   6502738
-  ],
   "29300": [
-   "Suku Cadang",
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "31004": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "10792": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "20112": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "20115": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "20116": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "20299": [
+   "UMSK Kota Bekasi",
+   6509218
+  ],
+  "27112": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "27113": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "28221": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "31009": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "16221": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "16299": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "20113": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "45301": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "46639": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "47111": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "47191": [
+   "UMSK Kota Bekasi",
+   6502738
+  ],
+  "47242": [
+   "UMSK Kota Bekasi",
    6502738
   ]
  },
  "Kabupaten Bekasi": {
-  "10710": [
-   "Roti",
-   6150885
+  "29101": [
+   "UMSK Kabupaten Bekasi",
+   6446938
   ],
-  "14111": [
-   "Pakaian Konveksi",
-   6150885
+  "29200": [
+   "UMSK Kabupaten Bekasi",
+   6446938
   ],
-  "15201": [
-   "Alas Kaki",
-   6150885
-  ],
-  "29100": [
-   "Kendaraan Bermotor",
-   6150885
+  "28140": [
+   "UMSK Kabupaten Bekasi",
+   6446938
   ],
   "29300": [
-   "Suku Cadang",
-   6150885
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "30911": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "30912": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "06100": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "24310": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "25910": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "28240": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "25932": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "49432": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "25920": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "24102": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "24203": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "28221": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "24320": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "23911": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "25999": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "26110": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "26120": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "26210": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "26410": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "27120": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "27201": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "32202": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "22292": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "45301": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "25951": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "26199": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "23957": [
+   "UMSK Kabupaten Bekasi",
+   6446938
+  ],
+  "24101": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "23990": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "25952": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "28193": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "23939": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22203": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22111": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22299": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "25991": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "26220": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "27510": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22291": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "27111": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "32402": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "35112": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "41013": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "32503": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "32909": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22293": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "17022": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22210": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22230": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "32901": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "20291": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "22220": [
+   "UMSK Kabupaten Bekasi",
+   6440511
+  ],
+  "10793": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "21022": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "18111": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "25992": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "11032": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "10510": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "10710": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "10750": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "10771": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "11031": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "11040": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "20118": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "20131": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "20221": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "21012": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "23929": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "23955": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "20232": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "52291": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "20116": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "22192": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "19212": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "47111": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "10721": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "46593": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "45405": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "13113": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "13132": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ],
+  "17021": [
+   "UMSK Kabupaten Bekasi",
+   6434083
+  ]
+ },
+ "Kota Depok": {
+  "20119": [
+   "UMSK Kota Depok",
+   6095843
+  ],
+  "22203": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "32909": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "28130": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "26120": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "21012": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "27201": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "22204": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "13921": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "22209": [
+   "UMSK Kota Depok",
+   5984238
+  ],
+  "28112": [
+   "UMSK Kota Depok",
+   5984238
   ]
  },
  "Kota Bogor": {
   "22111": [
-   "Ban",
-   5200000
+   "UMSK Kota Bogor",
+   5892320
   ],
-  "29100": [
-   "Kendaraan Bermotor",
-   5200000
-  ],
-  "29300": [
-   "Suku Cadang",
-   5200000
-  ],
-  "31001": [
-   "Furnitur Kayu",
-   5200000
-  ],
-  "20131": [
-   "Damar Buatan",
-   5100000
-  ],
-  "22299": [
-   "Barang Plastik Lainnya",
-   5100000
-  ],
-  "01193": [
-   "Budi Daya Tanaman",
-   5010000
-  ],
-  "10110": [
-   "Pemotongan Hewan",
-   5010000
-  ],
-  "10710": [
-   "Roti",
-   5010000
-  ],
-  "11051": [
-   "Air Kemasan",
-   5010000
-  ],
-  "15201": [
-   "Alas Kaki",
-   5010000
+  "13131": [
+   "UMSK Kota Bogor",
+   5846081
   ]
  },
  "Kabupaten Bogor": {
-  "10732": [
-   "Cokelat",
-   5050000
+  "20115": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "20221": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "20231": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "21011": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "21012": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
   "22111": [
-   "Ban",
-   5050000
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "29101": [
-   "Kendaraan Roda 4+",
-   5050000
+  "24102": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "10432": [
-   "Minyak Inti Sawit",
-   5000000
+  "25113": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "10799": [
-   "Makanan Lainnya",
-   5000000
-  ]
- },
- "Kota Depok": {
-  "22111": [
-   "Ban",
-   5200000
+  "25920": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "25940": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "25951": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "28240": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
   "29100": [
-   "Kendaraan Bermotor",
-   5200000
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
   "29300": [
-   "Suku Cadang",
-   5200000
-  ]
- },
- "Kabupaten Karawang": {
-  "29100": [
-   "Kendaraan Bermotor",
-   6200000
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "29300": [
-   "Suku Cadang",
-   6200000
+  "30911": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "22111": [
-   "Ban",
-   6200000
+  "30912": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "10710": [
-   "Roti",
-   6100000
+  "38221": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
-  "15201": [
-   "Alas Kaki",
-   6100000
+  "43211": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "07221": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "10739": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "10795": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ],
   "11051": [
-   "Air Kemasan",
-   6000000
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "11053": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "17014": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "20132": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "25111": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "25120": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "26702": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27113": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27120": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27201": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27202": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27330": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27409": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27510": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27520": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27530": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "28220": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "31022": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "10794": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "10799": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27401": [
+   "UMSK Kabupaten Bogor",
+   5530000
+  ],
+  "27403": [
+   "UMSK Kabupaten Bogor",
+   5530000
   ]
  },
  "Kabupaten Purwakarta": {
   "29100": [
-   "Kendaraan Bermotor",
-   5600000
+   "UMSK Kabupaten Purwakarta",
+   6329541
   ],
   "29300": [
-   "Suku Cadang",
-   5600000
+   "UMSK Kabupaten Purwakarta",
+   5943670
   ],
-  "10710": [
-   "Roti",
-   5500000
+  "52311": [
+   "UMSK Kabupaten Purwakarta",
+   5481819
   ],
-  "15201": [
-   "Alas Kaki",
-   5500000
+  "25119": [
+   "UMSK Kabupaten Purwakarta",
+   5481819
   ],
-  "11051": [
-   "Air Kemasan",
-   5400000
-  ]
- },
- "Kabupaten Bandung Barat": {
-  "29100": [
-   "Kendaraan Bermotor",
-   4300000
+  "10779": [
+   "UMSK Kabupaten Purwakarta",
+   5435150
   ],
-  "15201": [
-   "Alas Kaki",
-   4200000
+  "22206": [
+   "UMSK Kabupaten Purwakarta",
+   5435150
   ],
-  "11051": [
-   "Air Kemasan",
-   4100000
-  ]
- },
- "Kabupaten Bandung": {
-  "29100": [
-   "Kendaraan Bermotor",
-   4300000
+  "22204": [
+   "UMSK Kabupaten Purwakarta",
+   5435150
   ],
-  "22111": [
-   "Ban",
-   4300000
+  "23951": [
+   "UMSK Kabupaten Purwakarta",
+   5435150
   ],
-  "15201": [
-   "Alas Kaki",
-   4200000
+  "28240": [
+   "UMSK Kabupaten Purwakarta",
+   5451728
   ],
-  "11051": [
-   "Air Kemasan",
-   4100000
+  "20302": [
+   "UMSK Kabupaten Purwakarta",
+   5475150
   ]
  },
  "Kota Bandung": {
-  "29100": [
-   "Kendaraan Bermotor",
-   4700000
+  "22202": [
+   "UMSK Kota Bandung",
+   5087888
   ],
-  "22111": [
-   "Ban",
-   4700000
+  "25933": [
+   "UMSK Kota Bandung",
+   5087888
   ],
-  "15201": [
-   "Alas Kaki",
-   4600000
+  "27320": [
+   "UMSK Kota Bandung",
+   5087888
   ],
-  "11051": [
-   "Air Kemasan",
-   4500000
+  "31003": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "31004": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "27111": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "27113": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "27120": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "22220": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "26513": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "25920": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "25992": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "25111": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "25200": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "30301": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "30302": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "14111": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "13121": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "47111": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "55101": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "55102": [
+   "UMSK Kota Bandung",
+   5087888
+  ],
+  "56101": [
+   "UMSK Kota Bandung",
+   5087888
   ]
  },
  "Kota Cimahi": {
-  "29100": [
-   "Kendaraan Bermotor",
-   4200000
+  "21011": [
+   "UMSK Kota Cimahi",
+   4436709
   ],
-  "15201": [
-   "Alas Kaki",
-   4100000
+  "21012": [
+   "UMSK Kota Cimahi",
+   4436709
+  ],
+  "21013": [
+   "UMSK Kota Cimahi",
+   4436709
+  ],
+  "21014": [
+   "UMSK Kota Cimahi",
+   4436709
+  ],
+  "25992": [
+   "UMSK Kota Cimahi",
+   4425675
+  ],
+  "30912": [
+   "UMSK Kota Cimahi",
+   4425675
+  ],
+  "31004": [
+   "UMSK Kota Cimahi",
+   4425675
+  ]
+ },
+ "Kabupaten Bandung Barat": {
+  "14131": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "14111": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "10501": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "27113": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "10740": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "10791": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "21012": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "21013": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "32509": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "10509": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "20295": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "31029": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "10779": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ],
+  "22204": [
+   "UMSK Kabupaten Bandung Barat",
+   4342626
+  ]
+ },
+ "Kabupaten Bandung": {
+  "13992": [
+   "UMSK Kabupaten Bandung",
+   4298558
+  ],
+  "11051": [
+   "UMSK Kabupaten Bandung",
+   4298558
+  ],
+  "10501": [
+   "UMSK Kabupaten Bandung",
+   4288516
+  ],
+  "17011": [
+   "UMSK Kabupaten Bandung",
+   4288516
+  ],
+  "13991": [
+   "UMSK Kabupaten Bandung",
+   4288516
   ]
  },
  "Kabupaten Sumedang": {
-  "29100": [
-   "Kendaraan Bermotor",
-   4200000
+  "27120": [
+   "UMSK Kabupaten Sumedang",
+   4276114
   ],
-  "15201": [
-   "Alas Kaki",
-   4100000
+  "27320": [
+   "UMSK Kabupaten Sumedang",
+   4276114
   ],
-  "11051": [
-   "Air Kemasan",
-   4000000
+  "25999": [
+   "UMSK Kabupaten Sumedang",
+   4276114
+  ],
+  "25119": [
+   "UMSK Kabupaten Sumedang",
+   4276114
+  ],
+  "22192": [
+   "UMSK Kabupaten Sumedang",
+   4273744
+  ],
+  "13112": [
+   "UMSK Kabupaten Sumedang",
+   4273744
+  ],
+  "13113": [
+   "UMSK Kabupaten Sumedang",
+   4273744
+  ],
+  "13122": [
+   "UMSK Kabupaten Sumedang",
+   4273744
+  ],
+  "13133": [
+   "UMSK Kabupaten Sumedang",
+   4273744
+  ],
+  "13911": [
+   "UMSK Kabupaten Sumedang",
+   4273744
+  ],
+  "13999": [
+   "UMSK Kabupaten Sumedang",
+   4273744
   ]
  },
  "Kabupaten Sukabumi": {
-  "29100": [
-   "Kendaraan Bermotor",
-   3800000
+  "15022": [
+   "UMSK Kabupaten Sukabumi",
+   4240038
   ],
-  "15201": [
-   "Alas Kaki",
-   3700000
+  "11040": [
+   "UMSK Kabupaten Sukabumi",
+   4240038
   ],
-  "11051": [
-   "Air Kemasan",
-   3600000
-  ]
- },
- "Kota Sukabumi": {
-  "29100": [
-   "Kendaraan Bermotor",
-   3600000
+  "10510": [
+   "UMSK Kabupaten Sukabumi",
+   4240038
+  ],
+  "01468": [
+   "UMSK Kabupaten Sukabumi",
+   4240038
+  ],
+  "20232": [
+   "UMSK Kabupaten Sukabumi",
+   4240038
+  ],
+  "21012": [
+   "UMSK Kabupaten Sukabumi",
+   4240038
+  ],
+  "14111": [
+   "UMSK Kabupaten Sukabumi",
+   4157707
+  ],
+  "13999": [
+   "UMSK Kabupaten Sukabumi",
+   4157707
+  ],
+  "43211": [
+   "UMSK Kabupaten Sukabumi",
+   4157707
   ]
  },
  "Kabupaten Subang": {
-  "15202": [
-   "Sepatu Olahraga",
+  "23929": [
+   "UMSK Kabupaten Subang",
    4103147
   ],
-  "1468": [
-   "Pembibitan Ayam Ras",
+  "15121": [
+   "UMSK Kabupaten Subang",
+   4103147
+  ],
+  "01468": [
+   "UMSK Kabupaten Subang",
+   4103147
+  ],
+  "01461": [
+   "UMSK Kabupaten Subang",
+   4103147
+  ],
+  "17021": [
+   "UMSK Kabupaten Subang",
+   4103147
+  ],
+  "15202": [
+   "UMSK Kabupaten Subang",
    4103147
   ],
   "13112": [
-   "Pemintalan Benang",
+   "UMSK Kabupaten Subang",
    4308407
   ],
   "22111": [
-   "Ban",
-   4308407
+   "UMSK Kabupaten Subang",
+   4476966
+  ],
+  "10633": [
+   "UMSK Kabupaten Subang",
+   4476966
+  ],
+  "10621": [
+   "UMSK Kabupaten Subang",
+   4476966
   ],
   "10740": [
-   "Makaroni",
+   "UMSK Kabupaten Subang",
+   4476966
+  ],
+  "10771": [
+   "UMSK Kabupaten Subang",
    4476966
   ],
   "11051": [
-   "Air Kemasan",
+   "UMSK Kabupaten Subang",
    4476966
   ],
-  "29100": [
-   "Kendaraan Roda 4+",
+  "20131": [
+   "UMSK Kabupaten Subang",
    4476966
   ],
   "29300": [
-   "Suku Cadang",
+   "UMSK Kabupaten Subang",
+   4476966
+  ],
+  "29100": [
+   "UMSK Kabupaten Subang",
    4476966
   ]
  },
  "Kabupaten Cianjur": {
   "15201": [
-   "Alas Kaki",
+   "UMSK Kabupaten Cianjur",
    3660847
   ],
   "11051": [
-   "Air Kemasan",
+   "UMSK Kabupaten Cianjur",
    4393212
   ],
-  "1468": [
-   "Pembibitan Ayam Ras",
+  "01468": [
+   "UMSK Kabupaten Cianjur",
    3783000
   ]
  },
  "Kabupaten Majalengka": {
   "26120": [
-   "Semi Konduktor",
+   "UMSK Kabupaten Majalengka",
+   3482208
+  ],
+  "26399": [
+   "UMSK Kabupaten Majalengka",
    3482208
   ],
   "27310": [
-   "Kabel Serat Optik",
+   "UMSK Kabupaten Majalengka",
    3482208
   ],
+  "20116": [
+   "UMSK Kabupaten Majalengka",
+   3482208
+  ],
+  "22293": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
   "15201": [
-   "Alas Kaki",
+   "UMSK Kabupaten Majalengka",
    3472446
   ],
   "15202": [
-   "Sepatu Olahraga",
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "14111": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "14131": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "14120": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "15121": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "14303": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "13911": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "13921": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "13942": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "12011": [
+   "UMSK Kabupaten Majalengka",
    3472446
   ],
   "10710": [
-   "Roti",
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "10732": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "10794": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "10799": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "23953": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "16221": [
+   "UMSK Kabupaten Majalengka",
+   3472446
+  ],
+  "78300": [
+   "UMSK Kabupaten Majalengka",
    3472446
   ]
  },
  "Kota Tasikmalaya": {
   "52104": [
-   "Penyimpanan Minyak/Gas",
+   "UMSK Kota Tasikmalaya",
    3615805
   ]
  },
  "Kabupaten Cirebon": {
   "10710": [
-   "Roti",
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "12019": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "13930": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "13999": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "13122": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "14111": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "15112": [
+   "UMSK Kabupaten Cirebon",
    3213727
   ],
   "15201": [
-   "Alas Kaki",
+   "UMSK Kabupaten Cirebon",
    3213727
   ],
   "15202": [
-   "Sepatu Olahraga",
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "15203": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "16299": [
+   "UMSK Kabupaten Cirebon",
    3213727
   ],
   "22111": [
-   "Ban",
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "22220": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "22192": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "24102": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "28221": [
+   "UMSK Kabupaten Cirebon",
    3213727
   ],
   "29300": [
-   "Suku Cadang",
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "30912": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "27320": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "35113": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "38220": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "46499": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "47111": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "64190": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "66411": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "08999": [
+   "UMSK Kabupaten Cirebon",
+   3213727
+  ],
+  "13112": [
+   "UMSK Kabupaten Cirebon",
    3213727
   ]
  },
  "Kabupaten Indramayu": {
   "06100": [
-   "Minyak Bumi",
+   "UMSK Kabupaten Indramayu",
    3969939
   ],
   "06201": [
-   "Gas Alam",
+   "UMSK Kabupaten Indramayu",
    3969939
   ]
  },
  "Kabupaten Garut": {
   "15202": [
-   "Sepatu Olahraga",
+   "UMSK Kabupaten Garut",
    3286331
   ]
  }
